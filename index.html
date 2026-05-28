@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抖音视频数据分析工具 - 哈尔滨柒云科技有限公司</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .feature-list {
+            list-style: none;
+        }
+        
+        .feature-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list li:before {
+            content: "✅";
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .info-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .info-item strong {
+            color: #667eea;
+            display: block;
+            margin-bottom: 8px;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 20px;
+            opacity: 0.9;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+        
+        .contact-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .contact-info p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 抖音视频数据分析工具</h1>
+            <p>Douyin Video Data Analysis Tool</p>
+        </div>
+
+        <div class="card">
+            <h2>应用简介</h2>
+            <p>本工具是哈尔滨柒云科技有限公司专业打造的抖音视频数据分析平台，基于抖音开放平台官方 API，为内容创作者、MCN 机构和品牌方提供专业、准确的视频数据查询与分析服务。</p>
+            <p style="margin-top: 15px;">通过抖音官方授权的搜索接口，帮助用户高效获取视频内容数据，进行内容热度分析、竞品监控和市场趋势追踪。</p>
+        </div>
+
+        <div class="card">
+            <h2>核心功能</h2>
+            <ul class="feature-list">
+                <li><strong>关键词视频搜索</strong> - 支持按关键词搜索抖音视频，获取最新、最热内容</li>
+                <li><strong>视频数据分析</strong> - 提供点赞数、评论数、播放量等多维度数据统计</li>
+                <li><strong>内容热度监控</strong> - 实时监控特定话题或关键词的视频发布趋势</li>
+                <li><strong>竞品内容分析</strong> - 分析竞品账号视频的互动率和传播效果</li>
+                <li><strong>排序筛选</strong> - 支持按综合排序、最多点赞、最新发布等多种方式筛选</li>
+                <li><strong>时间范围过滤</strong> - 支持按发布时间筛选（24 小时内、7 天内、半年内）</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>技术特性</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>🔒 官方授权</strong>
+                    <p>基于抖音开放平台官方 API，数据准确可靠</p>
+                </div>
+                <div class="info-item">
+                    <strong>⚡ 实时数据</strong>
+                    <p>实时获取抖音视频数据，保证信息时效性</p>
+                </div>
+                <div class="info-item">
+                    <strong>🛡️ 安全合规</strong>
+                    <p>严格遵守抖音开放平台规范和数据安全法规</p>
+                </div>
+                <div class="info-item">
+                    <strong>📊 专业分析</strong>
+                    <p>提供多维度数据分析，支持决策优化</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>应用场景</h2>
+            <ul class="feature-list">
+                <li><strong>内容创作者</strong> - 分析热门话题，优化内容创作方向</li>
+                <li><strong>MCN 机构</strong> - 监控达人表现，评估内容质量</li>
+                <li><strong>品牌方</strong> - 追踪品牌曝光，评估营销效果</li>
+                <li><strong>市场研究</strong> - 分析行业趋势，洞察用户偏好</li>
+                <li><strong>数据分析师</strong> - 获取视频数据，进行深度分析</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>公司信息</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>🏢 公司名称</strong>
+                    <p>哈尔滨柒云科技有限公司</p>
+                </div>
+                <div class="info-item">
+                    <strong>📍 所在地区</strong>
+                    <p>中国·黑龙江·哈尔滨</p>
+                </div>
+                <div class="info-item">
+                    <strong>💼 业务类型</strong>
+                    <p>数据分析、技术服务</p>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <p><strong>合规声明：</strong></p>
+                <p>本工具严格遵守《中华人民共和国网络安全法》、《个人信息保护法》等相关法律法规，所有数据均通过抖音开放平台官方 API 获取，仅用于内部数据分析和业务优化，不会对外泄露或用于其他商业用途。</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 哈尔滨柒云科技有限公司 版权所有</p>
+            <p>Powered by Douyin Open Platform API</p>
+        </div>
+    </div>
+</body>
+</html>
